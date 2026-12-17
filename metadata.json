@@ -1,0 +1,6 @@
+{
+  "name": "CloudPlay Hub",
+  "description": "GameHub-inspired PlayStation and Steam cloud gaming launcher with Liquid Glass toggle, live Steam catalog, network latency diagnostics, and controller HUD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
